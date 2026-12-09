@@ -1,0 +1,93 @@
+# ==========================================
+# Java / Spring Boot / Maven
+# ==========================================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.hprof
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# ==========================================
+# React / TypeScript / Node.js
+# ==========================================
+node_modules/
+dist/
+dist-ssr/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+
+# ==========================================
+# IntelliJ IDEA
+# ==========================================
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ==========================================
+# Visual Studio Code
+# ==========================================
+.vscode/
+
+# ==========================================
+# Eclipse
+# ==========================================
+.project
+.classpath
+.settings/
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================================
+# Local database and Docker data
+# ==========================================
+postgres_data/
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# Test reports
+# ==========================================
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ==========================================
+# Operating system files
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary files
+# ==========================================
+*.tmp
+*.temp
+*.swp
+*.bak
