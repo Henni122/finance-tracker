@@ -22,7 +22,7 @@ coverage/
 # ==========================================
 # Environment variables and secrets
 # ==========================================
-.env
+docs/.env
 .env.*
 !.env.example
 !.env.*.example
@@ -35,7 +35,7 @@ secrets/
 # ==========================================
 # IntelliJ IDEA
 # ==========================================
-.idea/
+../.idea/
 *.iml
 *.ipr
 *.iws
