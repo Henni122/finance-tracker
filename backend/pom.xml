@@ -11,8 +11,10 @@
 	<groupId>com.financetracker</groupId>
 	<artifactId>backend</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>FinanceTracker Backend</name>
+	<description>
+			REST API for personal finance management
+	</description>
 	<url/>
 	<licenses>
 		<license/>
